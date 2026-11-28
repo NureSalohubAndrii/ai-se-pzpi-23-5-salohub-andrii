@@ -1,0 +1,21 @@
+[project]
+name = "manual-agent"
+version = "0.1.0"
+description = "Minimal AI agent with Observe-Reason-Validate-Act-Update-Evaluate loop for hybrid OLTP/OLAP concepts"
+readme = "README.md"
+authors = [
+    { name = "Andrii Salohub", email = "andrii.salohub@nure.ua" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.6.1",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
