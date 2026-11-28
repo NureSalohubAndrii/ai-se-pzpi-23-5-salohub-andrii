@@ -3,7 +3,7 @@
 ## «Побудова AI-агента: власний цикл Observe, Reason, Act, Evaluate і реалізація на Google ADK»
 
 - **Виконав:** Салогуб Андрій Сергійович, група ПЗПІ-23-5, e-mail: `andrii.salohub@nure.ua`
-- **Репозиторій:** `https://github.com/NureSalohubAndrii/ai-se-pzpi-23-5-salohub-andrii/tree/main/lab01-agents`
+- **Репозиторій:** `https://github.com/NureSalohubAndrii/ai-se-pzpi-23-5-salohub-andrii`
 
 ---
 
