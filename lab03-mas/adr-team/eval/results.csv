@@ -1,0 +1,11 @@
+id,system,options,consequences,format_issues,readiness_score,fe_recommendations,devops_risks,risk_categories,drafts,stop_reason,llm_calls,tokens,seconds
+R1,team,3,4,0,4,4,3,3,1,approved,4,6119,6.92
+R1,solo,3,4,0,5,4,4,4,1,single call,1,1844,5.23
+R2,team,2,4,0,4,3,4,4,1,approved,4,5880,6.16
+R2,solo,2,3,0,4,3,3,3,1,single call,1,1443,3.99
+R3,team,3,4,0,4,3,4,4,1,approved,4,5706,6.16
+R3,solo,3,4,0,4,3,3,3,1,single call,1,1764,5.46
+R4,team,2,4,0,4,4,4,4,1,approved,4,5423,5.46
+R4,solo,2,4,0,5,2,3,3,1,single call,1,1291,3.47
+R5,team,3,5,0,5,4,4,4,2,approved,8,15305,15.21
+R5,solo,3,4,0,4,3,3,3,1,single call,1,1657,4.73

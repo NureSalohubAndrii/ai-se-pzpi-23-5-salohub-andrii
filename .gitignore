@@ -6,3 +6,5 @@ __pycache__/
 .adk/
 .google-agents-cli/
 .DS_Store
+workbench.db
+*.db
